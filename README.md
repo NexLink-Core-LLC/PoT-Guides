@@ -1,41 +1,40 @@
 # Path of Titans Mod Documentation Hub
 
-A community-driven collection of guides, installation instructions, and configuration references for Path of Titans mods. Maintained by **NexLink Core** and the modding community.
+The official home for Path of Titans mod documentation. Modders and developers use this repository to publish and maintain guides, configuration references, and setup instructions for their mods.
 
-## What You'll Find Here
+Maintained by **NexLink Core**.
 
-- **Installation guides** for popular Path of Titans mods
-- **Configuration references** with example snippets
-- **Troubleshooting pages** for common issues
-- Step-by-step instructions written for server owners and players alike
+## For Modders & Developers
 
-## Repository Structure
+This is where you document your mod. Each mod gets its own Markdown file organized by category. Server owners and players rely on the docs you publish here, so keep them accurate and up to date.
 
-Guides are organized by category under `/guides/path-of-titans/`:
+### How It's Organized
 
 ```
 /guides/path-of-titans/
   utility-mods/
     path-of-titans-ptrtidbits.md
   gameplay-mods/
-    <mod-name>.md
+    path-of-titans-<mod-name>.md
   cosmetic-mods/
-    <mod-name>.md
+    path-of-titans-<mod-name>.md
   ...
 ```
 
-Each mod gets its own Markdown file within the appropriate category folder. Browse the [`/guides/`](./guides) directory to find documentation for a specific mod.
+### Adding or Updating Your Mod's Docs
 
-## Contributing
+1. Fork the repo or create a branch
+2. Add your mod's guide file under the appropriate category in `/guides/path-of-titans/`
+3. Submit a pull request
 
-We welcome contributions from approved modders. If you'd like to add documentation for your mod or improve an existing guide, read the [Contributing Guide](./CONTRIBUTING.md) to get started.
+See the [Contributing Guide](./CONTRIBUTING.md) for naming conventions, formatting rules, and what to include in your documentation.
 
-All contributions are submitted via pull request and **require approval before merging**. This ensures every guide meets our quality and accuracy standards.
+All pull requests are reviewed before merging.
+
+## For Server Owners & Players
+
+Browse the [`/guides/`](./guides) directory to find documentation for a specific mod. Each guide covers configuration options, setup instructions, and available commands.
 
 ## Code of Conduct
 
-Please review our [Code of Conduct](./CODE_OF_CONDUCT.md) before participating. We're committed to maintaining a welcoming and respectful community.
-
-## License
-
-This repository is dedicated to community documentation. All contributions remain the intellectual property of their respective authors and are shared for educational purposes.
+Please review our [Code of Conduct](./CODE_OF_CONDUCT.md) before contributing.
