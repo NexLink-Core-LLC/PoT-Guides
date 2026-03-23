@@ -1,0 +1,50 @@
+name: Mod Submission
+description: Submit a new mod to be documented in this repository
+title: "[Mod Submission]: "
+labels: ["mod-submission"]
+body:
+  - type: input
+    id: mod-name
+    attributes:
+      label: Mod Name
+      description: The name of the mod you are submitting.
+      placeholder: e.g., Realistic Growth
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: A brief description of what the mod does.
+      placeholder: Describe the mod's purpose and key features.
+    validations:
+      required: true
+
+  - type: input
+    id: link
+    attributes:
+      label: Link to Mod
+      description: A URL where the mod can be found or downloaded, if available.
+      placeholder: https://example.com/mod-page
+    validations:
+      required: false
+
+  - type: dropdown
+    id: contribution
+    attributes:
+      label: Will you write the documentation?
+      description: Are you planning to submit the documentation yourself via a pull request?
+      options:
+        - "Yes, I will submit a PR"
+        - "No, I'm requesting someone else document it"
+    validations:
+      required: true
+
+  - type: textarea
+    id: notes
+    attributes:
+      label: Additional Notes
+      description: Anything else reviewers should know about this mod.
+    validations:
+      required: false

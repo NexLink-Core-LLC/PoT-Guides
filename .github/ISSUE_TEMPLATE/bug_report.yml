@@ -1,0 +1,50 @@
+name: Bug Report
+description: Report an error or issue in the documentation
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: input
+    id: mod
+    attributes:
+      label: Mod Name
+      description: Which mod's documentation is affected?
+      placeholder: e.g., example-mod
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: What is wrong with the documentation?
+      placeholder: Describe the issue clearly.
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      description: If applicable, what steps did you follow that led to the issue?
+      placeholder: |
+        1. Go to the install.md page for example-mod
+        2. Follow step 3
+        3. The file path listed does not exist
+    validations:
+      required: false
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected Behavior
+      description: What should the documentation say or do?
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual Behavior
+      description: What does the documentation currently say or do?
+    validations:
+      required: true

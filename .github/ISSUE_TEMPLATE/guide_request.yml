@@ -1,0 +1,33 @@
+name: Guide Request
+description: Request documentation for a mod that isn't covered yet
+title: "[Guide Request]: "
+labels: ["guide-request"]
+body:
+  - type: input
+    id: mod
+    attributes:
+      label: Mod Name
+      description: Which mod needs documentation?
+      placeholder: e.g., critter-caves
+    validations:
+      required: true
+
+  - type: textarea
+    id: info-needed
+    attributes:
+      label: What Information Is Missing?
+      description: What should the guide cover? Be as specific as possible.
+      placeholder: |
+        - How to install the mod on a dedicated server
+        - Configuration options for spawn rates
+        - Known issues with version 2.x
+    validations:
+      required: true
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional Context
+      description: Any links, references, or details that would help a contributor write the guide.
+    validations:
+      required: false
