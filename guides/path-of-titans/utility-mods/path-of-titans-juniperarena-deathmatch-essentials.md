@@ -58,6 +58,7 @@ ExcludeExtraCall=false ; Whether or not to count extra calls (looks, shakes, etc
 `/groups Enable/Disable` - Enables or disables the persistent group system. RCON supported  
 
 `/messageall Channel "Message here"` - Sends a message to all players in the specified channel. RCON supported  
+`/announceplayer [Username/AGID] "Announcement"` - Sends an announcement to only the specified player. RCON supported  
 
 `/clearplayercooldowns AGID/Username` - Clears the specified players cooldowns. RCON supported  
 `/clearalleffects AGID/Username` - Clears the specified players effects. RCON supported  
