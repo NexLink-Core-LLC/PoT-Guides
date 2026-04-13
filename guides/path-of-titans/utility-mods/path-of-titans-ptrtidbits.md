@@ -48,13 +48,25 @@ MauledDuration=1200
 ```
 
 ### Commands
+**All commands require the PTRManager Creator Mode Object to be placed.**
 
-`/blind 1-10/off` - Used to optionally toggle blindness screen effects. Some effects can be combined. Use the same command to toggle the effect off, or use `/blind off` to disable all effects. **Requires the PTRManager Creator Mode Object to be placed.**
+`/blind 1-10/off` - Used to optionally toggle blindness screen effects. Some effects can be combined. Use the same command to toggle the effect off, or use `/blind off` to disable all effects.  
+`/bright` - Toggles a preset saturation amount for the players skin. Effect will persist through restarts until player uses the command again. Requires `DullEnabled=true` to be enabled  
+`/dull` - Toggles a preset desaturation amount for the players skin. Effect will persist through restarts until player uses the command again. Requires `BrightEnabled=true` to be enabled
+
+Bright and Dull default `Game.ini` settings
+```ini
+[PTRSettings]
+DullEnabled=false
+BrightEnabled=false
+DullAmount=0.3 ; For both dull and bright amount it is not recommened to go higher than 1 or -1
+BrightAmount=-0.2 ; BrightAmount should always be a negative number
+```
 
 #### Admin Only Commands:
 
-`/blindplayer Username/AGID 1-10/off` - Works the same as `/blind` but can be used on another player. RCON supported
-`/applymauled Username/AGID` - Used to apply Mauled to the specified player. If no player is specified, applies Mauled to yourself. RCON supported
-`/removemauled Username/AGID` - Used to removed Mauled from the specified player. If no player is specified, removes Mauled from yourself. RCON supported
+`/blindplayer Username/AGID 1-10/off` - Works the same as `/blind` but can be used on another player. RCON supported  
+`/applymauled Username/AGID` - Used to apply Mauled to the specified player. If no player is specified, applies Mauled to yourself. RCON supported  
+`/removemauled Username/AGID` - Used to removed Mauled from the specified player. If no player is specified, removes Mauled from yourself. RCON supported  
 
 All admin commands use their command name to give permission. For example, if you want to give a role permission to use /blindplayer use `+Permission=blindplayer`
