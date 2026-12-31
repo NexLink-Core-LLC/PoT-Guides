@@ -1,7 +1,0 @@
-{
-  "permissions": {
-    "allow": [
-      "Bash(find 'M:/Github \\(Repos\\)/NLC Repo/PoT-Guides/guides' -type f)"
-    ]
-  }
-}
