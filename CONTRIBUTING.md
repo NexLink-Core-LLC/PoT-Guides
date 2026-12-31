@@ -9,7 +9,7 @@ Any approved modder or community member with accurate, original knowledge of a m
 ## How to Contribute
 
 1. **Fork this repository** or create a new branch from `main`.
-2. **Add your mod guide** under the appropriate category in `/guides/path-of-titans/`, or edit an existing one.
+2. **Add your mod guide** under the appropriate category in `/guides/path-of-titans/`, or edit an existing one. For a new guide, start from a copy of [`templates/mod-guide.md`](./templates/mod-guide.md).
 3. **Submit a pull request** targeting the `main` branch.
 
 All pull requests are reviewed before merging. A maintainer will check your submission for accuracy, structure, and formatting.
@@ -43,6 +43,20 @@ See [`guides/path-of-titans/utility-mods/path-of-titans-ptrtidbits.md`](./guides
 - Use **code blocks** for config snippets, file paths, and commands
 - Write in plain language — assume the reader is a beginner
 - Keep paragraphs short and scannable
+
+Merged guides are also published on the NexLink Core website, so these rules are checked automatically on every pull request:
+
+- Start the file with one `# Title`, and use `##` or `###` for every other heading
+- Do not add a `---` block at the top. The website adds its own page details
+- Close every code block, and use straight quotes (`"`) inside them, not curly ones
+- Add a language to code blocks, such as ` ```ini ` for `Game.ini` settings (you get a warning if it is missing)
+- For note boxes, use `> [!NOTE]`, `[!TIP]`, `[!IMPORTANT]`, `[!WARNING]` or `[!CAUTION]`, with one paragraph of text
+- Do not use HTML, apart from simple tags such as `<br>` and `<ins>`. Put placeholders such as `<player>` in backticks
+- Use full web addresses (`https://...`) for links, or `#heading` for a heading on the same page
+- Host images on `web-cdn.alderongames.com`, `i.postimg.cc` or `imagebin.nexlinkservers.com`
+- Never include a real Discord webhook address
+
+If the check fails, open the **Files changed** tab of your pull request to see what to fix and where. If you have Node.js, you can run the same check yourself with `node scripts/check-guides.mjs`.
 
 ## Content Expectations
 

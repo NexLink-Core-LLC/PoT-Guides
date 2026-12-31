@@ -11,7 +11,7 @@
 - [ ] Follows the required folder structure (`/guides/path-of-titans/<category>/`)
 - [ ] Guide includes all relevant sections (overview, configuration, commands, troubleshooting)
 - [ ] Information is accurate and has been tested
-- [ ] Written in clear, properly formatted Markdown
+- [ ] Written in clear, properly formatted Markdown, and the "Check guides" check passes
 - [ ] No copied, spam, or malicious content
 - [ ] PR title follows the naming convention (`docs: add/update <mod-name>`)
 
