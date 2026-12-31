@@ -16,6 +16,14 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
+      - name: Block AI tool files
+        run: |
+          files=$(git ls-files -- ':(icase,glob)**/.claude/**' ':(icase,glob)**/.gitnexus/**' ':(icase,glob)**/CLAUDE.md' ':(icase,glob)**/CLAUDE.local.md' ':(icase,glob)**/AGENTS.md' ':(icase,glob)**/.mcp.json')
+          if [ -n "$files" ]; then
+            echo "::error::AI tool files must not be committed. Remove the files listed below with: git rm -r --cached <file>"
+            echo "$files"
+            exit 1
+          fi
       - name: Check the guides
         run: node scripts/check-guides.mjs
       - name: Test the checker
