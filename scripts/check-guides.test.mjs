@@ -13,6 +13,12 @@ const rejects = (body, pattern) => {
 
 test('accepts a correctly placed and named guide', () => assert.equal(checkPath(PATH), null));
 
+test('accepts modder pages, named after the modder', () => {
+  assert.equal(checkPath('guides/path-of-titans/modders/ancient-gods.md'), null);
+  assert.match(checkPath('guides/path-of-titans/modders/Ancient_Gods.md'), /modders\/<modder-name>/);
+  assert.ok(checkPath('guides/path-of-titans/modders/ancient-gods/index.md'));
+});
+
 test('rejects misplaced or misnamed files', () => {
   for (const p of [
     'guides/path-of-titans/path-of-titans-my-mod.md',
@@ -83,7 +89,9 @@ test('annotations cannot be broken by file content', () => {
   assert.equal(s, `::error file=${PATH},line=2::a%0A::warning::b%25`);
 });
 
-test('the template passes its own check', async () => {
-  const text = await readFile(new URL('../templates/mod-guide.md', import.meta.url), 'utf8');
-  assert.deepEqual(checkGuide(text), []);
-});
+for (const name of ['mod-guide.md', 'modder-page.md']) {
+  test(`the ${name} template passes its own check`, async () => {
+    const text = await readFile(new URL(`../templates/${name}`, import.meta.url), 'utf8');
+    assert.deepEqual(checkGuide(text), []);
+  });
+}

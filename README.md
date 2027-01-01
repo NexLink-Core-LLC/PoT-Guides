@@ -12,6 +12,8 @@ This is where you document your mod. Each mod gets its own Markdown file organiz
 
 ```
 /guides/path-of-titans/
+  modders/
+    absentia.md
   utility-mods/
     path-of-titans-ptrtidbits.md
   gameplay-mods/
@@ -20,6 +22,10 @@ This is where you document your mod. Each mod gets its own Markdown file organiz
     path-of-titans-<mod-name>.md
   ...
 ```
+
+### Editing Your Modder Page
+
+If you make modded dinosaurs, the [`modders`](./guides/path-of-titans/modders) folder has a file for your page on the NexLink Core website. Use it to introduce yourself, add your Discord and donation links, and describe your creatures.
 
 ### Adding or Updating Your Mod's Docs
 

@@ -14,11 +14,16 @@ import { fileURLToPath, pathToFileURL } from 'node:url';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const PATH_RE = /^guides\/path-of-titans\/[a-z0-9]+(-[a-z0-9]+)*\/path-of-titans-[a-z0-9]+(-[a-z0-9]+)*\.md$/;
+const MODDER_RE = /^guides\/path-of-titans\/modders\/[a-z0-9]+(-[a-z0-9]+)*\.md$/;
 const IMAGE_HOSTS = ['web-cdn.alderongames.com', 'i.postimg.cc', 'imagebin.nexlinkservers.com'];
 const ALLOWED_TAG = /<\/?(ins|br|kbd|sub|sup|b|i|u|em|strong|del)\s*\/?>/gi;
 const WEBHOOK = /discord(app)?\.com\/api\/(v\d+\/)?webhooks\/\d{15,}\//i;
 
 export function checkPath(file) {
+  if (file.startsWith('guides/path-of-titans/modders/')) {
+    if (MODDER_RE.test(file)) return null;
+    return 'Modder pages must be saved as guides/path-of-titans/modders/<modder-name>.md, using lowercase letters, numbers and hyphens.';
+  }
   if (PATH_RE.test(file)) return null;
   return 'Guides must be saved as guides/path-of-titans/<category>/path-of-titans-<mod-name>.md, using lowercase letters, numbers and hyphens.';
 }

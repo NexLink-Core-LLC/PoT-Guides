@@ -14,10 +14,23 @@ Any approved modder or community member with accurate, original knowledge of a m
 
 All pull requests are reviewed before merging. A maintainer will check your submission for accuracy, structure, and formatting.
 
+## Your Modder Page
+
+If you make modded dinosaurs, you also have a page on the NexLink Core website. You can edit it in [`guides/path-of-titans/modders/`](./guides/path-of-titans/modders), in the file named after you or your team.
+
+- **The top of the file** is your introduction. Say who you are, and add your Discord, donation, Trello or other links.
+- **A section named after a creature**, such as `## Acrocanthosaurus`, appears under that creature on your page. Keep the name exactly as it is in the file.
+- **Any other section**, such as `## Our Team`, appears below your introduction.
+
+Icons, stats and curve overrides are not in this file. NexLink Core keeps those up to date.
+
+Only edit your own page. Changes to donation links are checked with the modder before they are merged. If you have no file yet, copy [`templates/modder-page.md`](./templates/modder-page.md).
+
 ## File and Folder Naming Rules
 
 - Use **lowercase** letters only
 - Separate words with **hyphens** (`-`)
+- Name modder pages after the modder, such as `modders/absentia.md`
 - Prefix mod filenames with `path-of-titans-` (e.g., `path-of-titans-ptrtidbits.md`)
 - Place guides in the appropriate category folder under `/guides/path-of-titans/`
 
