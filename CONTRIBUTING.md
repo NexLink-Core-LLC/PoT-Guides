@@ -4,7 +4,17 @@ Thank you for your interest in contributing to the Path of Titans Mod Documentat
 
 ## Who Can Contribute
 
-Any approved modder or community member with accurate, original knowledge of a mod is welcome to contribute.
+Modders can edit their own pages once they have claimed them. Anyone who works on a mod is welcome to add a guide for it.
+
+## Claim Your Page
+
+You only do this once for each page. After that, only you and the other owners can change it.
+
+1. Open a [claim](https://github.com/NexLink-Core-LLC/PoT-Guides/issues/new?template=claim_page.yml) with the GitHub account you will edit with, and enter the name of your page.
+2. Send the link to your claim to NexLink Core on Discord, from the account you use for your mod. That is how we know it's you.
+3. Wait for the "Verified" reply on your claim. You can then edit your page.
+
+If several people work on your mod, each of them opens their own claim. If your mod has no page yet, add it with a pull request first, then claim it once it is merged.
 
 ## How to Contribute
 
@@ -24,7 +34,7 @@ If you make modded dinosaurs, you also have a page on the NexLink Core website. 
 
 Icons, stats and curve overrides are not in this file. NexLink Core keeps those up to date.
 
-Only edit your own page. Changes to donation links are checked with the modder before they are merged. If you have no file yet, copy [`templates/modder-page.md`](./templates/modder-page.md).
+You can only edit pages you have [claimed](#claim-your-page). Changes to donation links are checked with the modder before they are merged. If you have no file yet, copy [`templates/modder-page.md`](./templates/modder-page.md).
 
 ## File and Folder Naming Rules
 

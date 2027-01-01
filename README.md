@@ -27,6 +27,8 @@ This is where you document your mod. Each mod gets its own Markdown file organiz
 
 If you make modded dinosaurs, the [`modders`](./guides/path-of-titans/modders) folder has a file for your page on the NexLink Core website. Use it to introduce yourself, add your Discord and donation links, and describe your creatures.
 
+[Claim your page](https://github.com/NexLink-Core-LLC/PoT-Guides/issues/new?template=claim_page.yml) first. Once NexLink Core has confirmed it's you, only you can edit it.
+
 ### Adding or Updating Your Mod's Docs
 
 1. Fork the repo or create a branch

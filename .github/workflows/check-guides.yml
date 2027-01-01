@@ -26,5 +26,5 @@ jobs:
           fi
       - name: Check the guides
         run: node scripts/check-guides.mjs
-      - name: Test the checker
-        run: node --test scripts/check-guides.test.mjs
+      - name: Test the scripts
+        run: node --test scripts/check-guides.test.mjs scripts/page-owners.test.mjs

@@ -1,0 +1,25 @@
+name: Check page owner
+
+# pull_request_target runs this file and the script from main, so a pull request
+# cannot change its own check. Never check out or run the pull request's code here.
+on:
+  pull_request_target:
+    branches: [main]
+    types: [opened, synchronize, reopened]
+
+permissions:
+  contents: read
+  pull-requests: write
+
+jobs:
+  check-page-owner:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Check that the author owns the changed pages
+        run: node scripts/page-owners.mjs
+        env:
+          GITHUB_TOKEN: ${{ github.token }}

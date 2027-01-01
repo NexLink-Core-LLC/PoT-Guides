@@ -1,0 +1,26 @@
+name: Claim My Page
+description: Claim your modder page or mod guide, so that only you can edit it
+title: "[Claim]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use the GitHub account you will edit with. Claim one page at a time.
+        This form is public, so don't include private details.
+
+  - type: input
+    id: page
+    attributes:
+      label: Your page
+      description: The name of your page, or a link to it.
+      placeholder: e.g., absentia
+    validations:
+      required: true
+
+  - type: input
+    id: discord
+    attributes:
+      label: Your Discord name
+      description: The Discord account you use for your mod. We will confirm the claim with you there.
+    validations:
+      required: true
