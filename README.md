@@ -1,48 +1,39 @@
-# Path of Titans Mod Documentation Hub
+# Path of Titans Mod Guides
 
-The official home for Path of Titans mod documentation. Modders and developers use this repository to publish and maintain guides, configuration references, and setup instructions for their mods.
+This is where Path of Titans modders write the guides and modder pages shown on the NexLink Core website. It is run by **NexLink Core**.
 
-Maintained by **NexLink Core**.
+**Never used GitHub before? That's fine.** You can do everything in your web browser. There is nothing to install and no coding. You only need a free [GitHub account](https://github.com/signup).
 
-## For Modders & Developers
+## What do you want to do?
 
-This is where you document your mod. Each mod gets its own Markdown file organized by category. Server owners and players rely on the docs you publish here, so keep them accurate and up to date.
+| I want to... | Go here |
+|---|---|
+| Edit my modder page or mod guide for the first time | [Claim your page](./CONTRIBUTING.md#claim-your-page), then [edit it](./CONTRIBUTING.md#edit-your-page) |
+| Edit a page I have already claimed | [Edit your page](./CONTRIBUTING.md#edit-your-page) |
+| Add a page or guide that isn't here yet | [Add a new page](./CONTRIBUTING.md#add-a-new-page) |
+| Read a mod's guide | [Browse the guides](./guides/path-of-titans) |
+| Report a mistake in a guide | [Report a mistake](https://github.com/NexLink-Core-LLC/PoT-Guides/issues/new?template=bug_report.yml) |
+| Ask for a guide that doesn't exist yet | [Request a guide](https://github.com/NexLink-Core-LLC/PoT-Guides/issues/new?template=guide_request.yml) |
 
-### How It's Organized
+## How it works
 
-```
-/guides/path-of-titans/
-  modders/
-    absentia.md
-  utility-mods/
-    path-of-titans-ptrtidbits.md
-  gameplay-mods/
-    path-of-titans-<mod-name>.md
-  cosmetic-mods/
-    path-of-titans-<mod-name>.md
-  ...
-```
+1. **Claim your page.** Fill in a short form, then message us on Discord so we know it's you. You do this once for each page.
+2. **Edit your page.** Click the pencil, make your changes and send them to us.
+3. **We review it.** Once we approve your changes, they are added here and then to the website.
 
-### Editing Your Modder Page
+You can't break anything. Nothing you change goes live until we have checked it.
 
-If you make modded dinosaurs, the [`modders`](./guides/path-of-titans/modders) folder has a file for your page on the NexLink Core website. Use it to introduce yourself, add your Discord and donation links, and describe your creatures.
+The [step-by-step guide](./CONTRIBUTING.md) shows you what to click.
 
-[Claim your page](https://github.com/NexLink-Core-LLC/PoT-Guides/issues/new?template=claim_page.yml) first. Once NexLink Core has confirmed it's you, only you can edit it.
+## Where things are
 
-### Adding or Updating Your Mod's Docs
+Everything is in the [`guides/path-of-titans`](./guides/path-of-titans) folder:
 
-1. Fork the repo or create a branch
-2. Add your mod's guide file under the appropriate category in `/guides/path-of-titans/`
-3. Submit a pull request
+- [`modders`](./guides/path-of-titans/modders) has one page for each modder or team who makes modded dinosaurs: who they are, their links and their creatures.
+- [`utility-mods`](./guides/path-of-titans/utility-mods) has guides for utility mods: settings, commands and fixes for common problems.
 
-See the [Contributing Guide](./CONTRIBUTING.md) for naming conventions, formatting rules, and what to include in your documentation.
+Other kinds of mods get their own folder when their first guide is added, such as `gameplay-mods` or `cosmetic-mods`.
 
-All pull requests are reviewed before merging.
+## Be kind
 
-## For Server Owners & Players
-
-Browse the [`/guides/`](./guides) directory to find documentation for a specific mod. Each guide covers configuration options, setup instructions, and available commands.
-
-## Code of Conduct
-
-Please review our [Code of Conduct](./CODE_OF_CONDUCT.md) before contributing.
+Please read our short [Code of Conduct](./CODE_OF_CONDUCT.md) before you take part.
